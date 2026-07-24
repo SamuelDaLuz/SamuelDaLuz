@@ -4,7 +4,6 @@
 
 **Desenvolvedor/Programador & Estudante de Sistemas de Informação**
 
-
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SamuelDaLuz)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:samueldaluzvianamartins@gmail.com)
 
@@ -26,9 +25,9 @@ Desenvolvedor focado em **Java** e **Linguagem C**, construindo soluções com f
 
 | Categoria | Tecnologias e Ferramentas |
 | :--- | :--- |
-| **Linguagens Principal** | `Java` • `C` |
-| **Conceitos & Práticas** | POO • Manipulação de Memória • Estrutura de Dados|
-| **Ferramentas & Dev** | Git • GitHub • VS Code • GCC  |
+| **Linguagens Principais** | `Java` • `C` |
+| **Conceitos & Práticas** | POO • Manipulação de Memória • Estrutura de Dados |
+| **Ferramentas & Dev** | Git • GitHub • VS Code • GCC |
 
 ---
 
@@ -37,11 +36,15 @@ Desenvolvedor focado em **Java** e **Linguagem C**, construindo soluções com f
 #### 🏦 [Gerenciador de Matrículas](https://github.com/SamuelDaLuz/sistema-de-matriculas-java)
 > Sistema em Java desenvolvido no modelo de linha de comando com foco em segurança da informação, além de gerenciamento orientado a objetos.
 
-#### 🌤️ [Controle Bancário](https://github.com/SamuelDaLuz/sistema-bancario-java)
+#### 💳 [Controle Bancário](https://github.com/SamuelDaLuz/sistema-bancario-java)
 > Utilitário nativo em Java para simulação de controle de contas bancárias.
 
 ---
 
 <div align="center">
+
+### 📫 Vamos nos conectar?
+
+Se quiser trocar uma ideia sobre desenvolvimento, projetos ou oportunidades, fique à vontade para me mandar uma mensagem!
 
 </div>
