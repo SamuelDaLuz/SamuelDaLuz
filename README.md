@@ -28,10 +28,10 @@ Desenvolvedor focado em **Java** e **Linguagem C**, construindo soluções com f
 
 ### 📌 Projetos em Destaque
 
-#### 🏫 [Gerenciador de Matrículas](./sistema-de-matriculas-java)
+#### 🏫 [Gerenciador de Matrículas](https://github.com/SamuelDaLuz/sistema-de-matriculas-java)
 Sistema em Java desenvolvido no modelo de linha de comando (CLI) com foco em segurança da informação e gerenciamento orientado a objetos.
 
-#### 💳 [Controle Bancário](./sistema-bancario-java)
+#### 💳 [Controle Bancário](https://github.com/SamuelDaLuz/sistema-bancario-java)
 Utilitário nativo em Java para simulação de controle de contas bancárias.
 
 ---
