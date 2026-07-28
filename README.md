@@ -22,7 +22,7 @@ Desenvolvedor focado em **Java** e **Linguagem C**, construindo soluções com f
 | :--- | :--- |
 | **Linguagens Principais** | `Java` • `C` |
 | **Conceitos & Práticas** | POO • Manipulação de Memória • Estrutura de Dados |
-| **Ferramentas & Dev** | Git • GitHub • VS Code • GCC |
+| **Ferramentas & Dev** | GitHub • VS Code • GCC |
 
 ---
 
