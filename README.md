@@ -1,4 +1,4 @@
-# 👋 Olá, meu nome é Samuel!
+# 👋 Prazer, meu nome é Samuel!
 
 **Desenvolvedor / Programador & Estudante de Sistemas de Informação**
 
